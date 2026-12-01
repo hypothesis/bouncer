@@ -8,7 +8,7 @@ build==1.0.3
     # via pip-tools
 click==8.1.7
     # via pip-tools
-flake8==7.3.0
+flake8==7.5.0
     # via -r requirements/lint.in
 mccabe==0.7.0
     # via flake8
@@ -22,9 +22,9 @@ pip-tools==7.6.2
     # via
     #   -r requirements/lint.in
     #   pip-sync-faster
-pycodestyle==2.14.0
+pycodestyle==2.15.0
     # via flake8
-pyflakes==3.4.0
+pyflakes==4.1.0
     # via flake8
 pyproject-hooks==1.0.0
     # via
