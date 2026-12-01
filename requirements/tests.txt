@@ -27,7 +27,7 @@ factory-boy==3.3.3
     # via -r requirements/tests.in
 faker==22.2.0
     # via factory-boy
-gunicorn==26.0.0
+gunicorn==27.0.1
     # via -r requirements/requirements.txt
 h-pyramid-sentry==1.2.4
     # via -r requirements/requirements.txt
@@ -56,9 +56,7 @@ newrelic==11.0.1
     # via -r requirements/requirements.txt
 packaging==26.3
     # via
-    #   -r requirements/requirements.txt
     #   build
-    #   gunicorn
     #   pytest
     #   wheel
 pastedeploy==3.1.0
