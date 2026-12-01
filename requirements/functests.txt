@@ -23,7 +23,7 @@ click==8.1.7
     # via pip-tools
 elasticsearch==6.3.1
     # via -r requirements/requirements.txt
-gunicorn==26.0.0
+gunicorn==27.0.1
     # via -r requirements/requirements.txt
 h-matchers==1.2.17
     # via -r requirements/functests.in
@@ -52,9 +52,7 @@ newrelic==11.0.1
     # via -r requirements/requirements.txt
 packaging==26.3
     # via
-    #   -r requirements/requirements.txt
     #   build
-    #   gunicorn
     #   pytest
     #   wheel
 pastedeploy==3.1.0
