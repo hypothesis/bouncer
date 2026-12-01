@@ -116,7 +116,7 @@ pyramid-jinja2==2.10.1
     # via -r requirements/requirements.txt
 requests==2.33.0
     # via -r requirements/requirements.txt
-sentry-sdk==2.58.0
+sentry-sdk==3.0.1
     # via
     #   -r requirements/requirements.txt
     #   h-pyramid-sentry
