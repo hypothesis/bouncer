@@ -22,9 +22,7 @@ charset-normalizer==3.3.2
 click==8.1.7
     # via pip-tools
 decorator==5.1.1
-    # via
-    #   ipdb
-    #   ipython
+    # via ipdb
 elasticsearch==6.3.1
     # via -r requirements/requirements.txt
 executing==2.0.1
@@ -43,7 +41,7 @@ idna==3.20
     #   requests
 ipdb==0.13.13
     # via -r requirements/dev.in
-ipython==9.7.0
+ipython==9.19.1
     # via
     #   -r requirements/dev.in
     #   ipdb
@@ -94,6 +92,8 @@ plaster-pastedeploy==1.0.1
     #   -r requirements/requirements.txt
     #   pyramid
 prompt-toolkit==3.0.43
+    # via ipython
+psutil==7.2.2
     # via ipython
 ptyprocess==0.7.0
     # via pexpect
