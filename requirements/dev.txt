@@ -10,7 +10,7 @@ build==1.0.3
     # via pip-tools
 cachetools==6.2.2
     # via -r requirements/requirements.txt
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   -r requirements/requirements.txt
     #   requests
